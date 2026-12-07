@@ -1,38 +1,38 @@
 name,url,fetch_ok,bytes,parsed,error
-yuechan_live,https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u,True,33963,0,
-fanmingming_ipv6_raw,https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u,True,25215,82,
-pizazz_ai_m3u,https://raw.githubusercontent.com/PizazzGY/TV/master/output/user_result.m3u,False,0,0,<HTTPError 404: 'Not Found'>
-guovin_all,https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u,True,396412,1619,
-migu_interface,https://develop202.github.io/migu_video/interface.txt,True,469,0,
-burningc4_ipv4,https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u,True,8021,58,
-suxuang_ipv4,https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u,True,268845,1226,
 kimentanm_aptv,https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u,True,21971,120,
-yang_gather,https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u,True,26227,123,
-pizazz_ai_txt,https://raw.githubusercontent.com/PizazzGY/TV/master/output/user_result.txt,False,0,0,<HTTPError 404: 'Not Found'>
+guovin_all,https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u,True,396412,1619,
+pizazz_ai_m3u,https://raw.githubusercontent.com/PizazzGY/TV/master/output/user_result.m3u,False,0,0,<HTTPError 404: 'Not Found'>
+iptv_org_tw,https://iptv-org.github.io/iptv/countries/tw.m3u,True,6099,33,
 free_tv_world,https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8,True,585656,2184,
-suxuang_ipv6,https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u,True,200521,862,
+pizazz_ai_txt,https://raw.githubusercontent.com/PizazzGY/TV/master/output/user_result.txt,False,0,0,<HTTPError 404: 'Not Found'>
 guovin_ipv4,https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u,True,106329,473,
-iptv_org_tw,https://iptv-org.github.io/iptv/countries/tw.m3u,True,6277,34,
-vamoschuck_m3u,https://raw.githubusercontent.com/vamoschuck/TV/main/M3U,True,147124,789,
-epg_tw,https://epg.pw/test_channels_taiwan.m3u,True,19350,63,
-epg_sg,https://epg.pw/test_channels_singapore.m3u,True,2898,9,
-epg_hk,https://epg.pw/test_channels_hong_kong.m3u,True,11235,35,
-epg_mo,https://epg.pw/test_channels_macau.m3u,True,6134,19,
+migu_interface,https://develop202.github.io/migu_video/interface.txt,True,469,0,
+fanmingming_ipv6_raw,https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u,True,25215,82,
+suxuang_ipv4,https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u,True,268845,1226,
 freetv_douyu,https://live.freetv.top/douyuyqk.m3u,False,0,0,<HTTPError 402: 'Payment Required'>
-epg_my,https://epg.pw/test_channels_malaysia.m3u,True,8421,26,
-freetv_huya,https://live.freetv.top/huyayqk.m3u,False,0,0,<HTTPError 402: 'Payment Required'>
-mursor_bililive,https://gongdian.top/tv/Mursor/bililive.m3u,False,0,0,"URLError(gaierror(-5, 'No address associated with hostname'))"
-mursor_yy,https://gongdian.top/tv/Mursor/yylunbo.m3u,False,0,0,"URLError(gaierror(-5, 'No address associated with hostname'))"
-iptv_org_all,https://iptv-org.github.io/iptv/index.m3u,True,2680601,11606,
-guovin_ipv6,https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u,True,330476,1303,
-utako_jp,https://web.utako.moe/jp.m3u,False,0,0,"URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))"
-bigbiggrandg_gather,https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u,True,329793,1955,
+epg_mo,https://epg.pw/test_channels_macau.m3u,True,6134,19,
+burningc4_ipv4,https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u,True,8021,58,
+suxuang_ipv6,https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u,True,200521,862,
+yang_gather,https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u,True,26227,123,
+epg_hk,https://epg.pw/test_channels_hong_kong.m3u,True,19703,62,
+epg_tw,https://epg.pw/test_channels_taiwan.m3u,True,23588,76,
 fanmingming_ipv6_mirror,https://live.fanmingming.cn/tv/m3u/ipv6.m3u,True,25215,82,
-epg_cn,https://epg.pw/test_channels.m3u,True,544561,1724,
+yuechan_live,https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u,True,33963,0,
+vamoschuck_m3u,https://raw.githubusercontent.com/vamoschuck/TV/main/M3U,True,147124,789,
+freetv_huya,https://live.freetv.top/huyayqk.m3u,False,0,0,<HTTPError 402: 'Payment Required'>
+guovin_ipv6,https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u,True,330476,1303,
+bigbiggrandg_gather,https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u,True,329793,1955,
+epg_sg,https://epg.pw/test_channels_singapore.m3u,True,3768,12,
+epg_my,https://epg.pw/test_channels_malaysia.m3u,True,13502,42,
+iptv_org_all,https://iptv-org.github.io/iptv/index.m3u,True,2668117,11607,
+epg_cn,https://epg.pw/test_channels.m3u,True,621860,1971,
+utako_jp,https://web.utako.moe/jp.m3u,False,0,0,"URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))"
+zbds_iptv4_txt,https://live.zbds.top/tv/iptv4.txt,True,38235,444,
+zbds_iptv4_m3u,https://live.zbds.top/tv/iptv4.m3u,True,79399,333,
 zbds_iptv6_m3u,https://live.zbds.top/tv/iptv6.m3u,True,282,1,
 zbds_iptv6_txt,https://live.zbds.top/tv/iptv6.txt,True,267,2,
-zbds_iptv4_txt,https://live.zbds.top/tv/iptv4.txt,True,39247,457,
-zbds_iptv4_m3u,https://live.zbds.top/tv/iptv4.m3u,True,81502,343,
 jacktv_oversea,https://php.946985.filegear-sg.me/jackTV.m3u,True,59941,211,
 gitee_dsy,https://gitee.com/xxy002/zhiboyuan/raw/master/dsy,False,0,0,<HTTPError 404: 'Not Found'>
-iyouhun_zb,https://www.iyouhun.com/tv/zb,True,522500,7373,
+mursor_bililive,https://gongdian.top/tv/Mursor/bililive.m3u,False,0,0,"URLError(gaierror(-5, 'No address associated with hostname'))"
+mursor_yy,https://gongdian.top/tv/Mursor/yylunbo.m3u,False,0,0,"URLError(gaierror(-5, 'No address associated with hostname'))"
+iyouhun_zb,https://www.iyouhun.com/tv/zb,True,539262,7630,
