@@ -1,38 +1,38 @@
 name,url,fetch_ok,bytes,parsed,error
-kimentanm_aptv,https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u,True,21971,120,
-guovin_all,https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u,True,396412,1619,
-guovin_ipv4,https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u,True,106329,473,
-pizazz_ai_m3u,https://raw.githubusercontent.com/PizazzGY/TV/master/output/user_result.m3u,False,0,0,<HTTPError 404: 'Not Found'>
-yuechan_live,https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u,True,33681,0,
 pizazz_ai_txt,https://raw.githubusercontent.com/PizazzGY/TV/master/output/user_result.txt,False,0,0,<HTTPError 404: 'Not Found'>
-epg_hk,https://epg.pw/test_channels_hong_kong.m3u,True,18485,58,
+pizazz_ai_m3u,https://raw.githubusercontent.com/PizazzGY/TV/master/output/user_result.m3u,False,0,0,<HTTPError 404: 'Not Found'>
 burningc4_ipv4,https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u,True,8021,58,
 iptv_org_tw,https://iptv-org.github.io/iptv/countries/tw.m3u,True,5870,32,
-yang_gather,https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u,True,26227,123,
+yuechan_live,https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u,True,33681,0,
 fanmingming_ipv6_raw,https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u,True,25215,82,
-suxuang_ipv6,https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u,True,200521,862,
-suxuang_ipv4,https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u,True,268845,1226,
-iptv_org_all,https://iptv-org.github.io/iptv/index.m3u,True,2615818,11450,
-epg_sg,https://epg.pw/test_channels_singapore.m3u,True,3409,11,
-epg_mo,https://epg.pw/test_channels_macau.m3u,True,6134,19,
 migu_interface,https://develop202.github.io/migu_video/interface.txt,True,469,0,
-free_tv_world,https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8,True,585656,2184,
+suxuang_ipv4,https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u,True,268845,1226,
+free_tv_world,https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8,True,588841,2196,
+guovin_ipv4,https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u,True,106329,473,
+kimentanm_aptv,https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u,True,22334,122,
+guovin_all,https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u,True,396412,1619,
+yang_gather,https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u,True,26227,123,
+epg_tw,https://epg.pw/test_channels_taiwan.m3u,True,17432,55,
 vamoschuck_m3u,https://raw.githubusercontent.com/vamoschuck/TV/main/M3U,True,147124,789,
-epg_my,https://epg.pw/test_channels_malaysia.m3u,True,12790,40,
-epg_tw,https://epg.pw/test_channels_taiwan.m3u,True,19405,61,
-freetv_huya,https://live.freetv.top/huyayqk.m3u,False,0,0,<HTTPError 402: 'Payment Required'>
-freetv_douyu,https://live.freetv.top/douyuyqk.m3u,False,0,0,<HTTPError 402: 'Payment Required'>
+suxuang_ipv6,https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u,True,200521,862,
+epg_sg,https://epg.pw/test_channels_singapore.m3u,True,4641,15,
 bigbiggrandg_gather,https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u,True,329793,1955,
-guovin_ipv6,https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u,True,330476,1303,
-mursor_bililive,https://gongdian.top/tv/Mursor/bililive.m3u,False,0,0,"URLError(gaierror(-5, 'No address associated with hostname'))"
-mursor_yy,https://gongdian.top/tv/Mursor/yylunbo.m3u,False,0,0,"URLError(gaierror(-5, 'No address associated with hostname'))"
-epg_cn,https://epg.pw/test_channels.m3u,True,590748,1872,
-fanmingming_ipv6_mirror,https://live.fanmingming.cn/tv/m3u/ipv6.m3u,True,25215,82,
+epg_hk,https://epg.pw/test_channels_hong_kong.m3u,True,14418,45,
+epg_my,https://epg.pw/test_channels_malaysia.m3u,True,10555,33,
+epg_mo,https://epg.pw/test_channels_macau.m3u,True,6134,19,
 utako_jp,https://web.utako.moe/jp.m3u,False,0,0,"URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))"
-zbds_iptv6_txt,https://live.zbds.top/tv/iptv6.txt,True,267,2,
-zbds_iptv4_m3u,https://live.zbds.top/tv/iptv4.m3u,True,80136,335,
+guovin_ipv6,https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u,True,330476,1303,
+epg_cn,https://epg.pw/test_channels.m3u,True,492908,1570,
+iptv_org_all,https://iptv-org.github.io/iptv/index.m3u,True,2632571,11523,
+fanmingming_ipv6_mirror,https://live.fanmingming.cn/tv/m3u/ipv6.m3u,True,25215,82,
+mursor_yy,https://gongdian.top/tv/Mursor/yylunbo.m3u,False,0,0,"URLError(gaierror(-5, 'No address associated with hostname'))"
+mursor_bililive,https://gongdian.top/tv/Mursor/bililive.m3u,False,0,0,"URLError(gaierror(-5, 'No address associated with hostname'))"
+zbds_iptv4_txt,https://live.zbds.top/tv/iptv4.txt,True,37625,437,
+zbds_iptv4_m3u,https://live.zbds.top/tv/iptv4.m3u,True,78630,331,
 zbds_iptv6_m3u,https://live.zbds.top/tv/iptv6.m3u,True,282,1,
-zbds_iptv4_txt,https://live.zbds.top/tv/iptv4.txt,True,38300,443,
+zbds_iptv6_txt,https://live.zbds.top/tv/iptv6.txt,True,267,2,
 jacktv_oversea,https://php.946985.filegear-sg.me/jackTV.m3u,True,59941,211,
+iyouhun_zb,https://www.iyouhun.com/tv/zb,True,542682,7611,
 gitee_dsy,https://gitee.com/xxy002/zhiboyuan/raw/master/dsy,False,0,0,<HTTPError 404: 'Not Found'>
-iyouhun_zb,https://www.iyouhun.com/tv/zb,True,535199,7508,
+freetv_huya,https://live.freetv.top/huyayqk.m3u,False,0,0,TimeoutError('The read operation timed out')
+freetv_douyu,https://live.freetv.top/douyuyqk.m3u,False,0,0,TimeoutError('The read operation timed out')
